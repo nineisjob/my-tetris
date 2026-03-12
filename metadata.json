@@ -1,0 +1,5 @@
+{
+  "name": "Tetris Clone",
+  "description": "A fully functional Tetris game built with React and Tailwind CSS.",
+  "requestFramePermissions": []
+}
